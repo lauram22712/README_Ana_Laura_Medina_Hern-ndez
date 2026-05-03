@@ -1,4 +1,4 @@
-# README_Ana_Laura_Medina_Hern-ndez
+# README_Ana_Laura_Medina_Hernandez
 Hola 👋, soy Ana Medina
 QA Enginner Junior con conocimientos en procesos de control de calidad enfocados en el desarrollo de software (casos de prueba, API, Postman, Jira).
 
